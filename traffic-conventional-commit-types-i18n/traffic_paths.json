@@ -6,6 +6,18 @@
     "uniques": 3
   },
   {
+    "path": "/yi-Xu-0100/conventional-commit-types-i18n/blob/main/CHANGELOG.md",
+    "title": "/blob/main/CHANGELOG.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/conventional-commit-types-i18n/commits/main/CHANGELOG.md",
+    "title": "/commits/main/CHANGELOG.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/yi-Xu-0100/conventional-commit-types-i18n/blob/main/locale/en.json",
     "title": "/blob/main/locale/en.json",
     "count": 1,

@@ -6,12 +6,6 @@
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/yi-Xu-0100/repo-list-generator/blob/main/CHANGELOG.md",
     "title": "/blob/main/CHANGELOG.md",
     "count": 1,
@@ -30,14 +24,14 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/commit/635e694d6bf67690e59438308e32a5687f38942e",
-    "title": "/commit/635e694d6bf67690e59438308e32a5687f38942e",
+    "path": "/yi-Xu-0100/repo-list-generator/pull/185",
+    "title": "/pull/185",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/pull/185",
-    "title": "/pull/185",
+    "path": "/yi-Xu-0100/repo-list-generator/releases",
+    "title": "/releases",
     "count": 1,
     "uniques": 1
   },

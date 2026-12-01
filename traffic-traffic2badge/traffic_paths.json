@@ -1,9 +1,21 @@
 [
   {
+    "path": "/yi-Xu-0100/traffic2badge",
+    "title": "Overview",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/traffic2badge/activity",
+    "title": "/activity",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/yi-Xu-0100/traffic2badge/blob/main/README.md",
     "title": "/blob/main/README.md",
-    "count": 2,
-    "uniques": 2
+    "count": 1,
+    "uniques": 1
   },
   {
     "path": "/yi-Xu-0100/traffic2badge/issues",
