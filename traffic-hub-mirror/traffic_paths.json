@@ -6,12 +6,6 @@
     "uniques": 7
   },
   {
-    "path": "/yi-Xu-0100/hub-mirror/blob/main/README.md",
-    "title": "/blob/main/README.md",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "path": "/yi-Xu-0100/hub-mirror/blob/main/static/add_secret_key.png",
     "title": "/blob/main/static/add_secret_key.png",
     "count": 2,
@@ -30,20 +24,14 @@
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/hub-mirror/commit/491b9e2be5d9c786dc5602ddbaca4da149ed4efa",
-    "title": "/commit/491b9e2be5d9c786dc5602ddbaca4da149ed4efa",
+    "path": "/yi-Xu-0100/hub-mirror/tags",
+    "title": "/tags",
     "count": 2,
-    "uniques": 1
+    "uniques": 2
   },
   {
     "path": "/yi-Xu-0100/hub-mirror/actions",
     "title": "/actions",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/hub-mirror/blob/main/.prettierrc.json",
-    "title": "/blob/main/.prettierrc.json",
     "count": 1,
     "uniques": 1
   },
@@ -54,8 +42,20 @@
     "uniques": 1
   },
   {
+    "path": "/yi-Xu-0100/hub-mirror/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
     "path": "/yi-Xu-0100/hub-mirror/blob/main/static/add_pub_key.png",
     "title": "/blob/main/static/add_pub_key.png",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/hub-mirror/blob/main/static/add_secret_token.png",
+    "title": "/blob/main/static/add_secret_token.png",
     "count": 1,
     "uniques": 1
   }
