@@ -12,6 +12,12 @@
     "uniques": 3
   },
   {
+    "path": "/yi-Xu-0100/traffic-to-badge/blob/main/CHANGELOG.md",
+    "title": "/blob/main/CHANGELOG.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/yi-Xu-0100/traffic-to-badge/blob/main/CHANGELOG_CN.md",
     "title": "/blob/main/CHANGELOG_CN.md",
     "count": 2,
@@ -30,18 +36,6 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/traffic-to-badge/blob/main/CHANGELOG.md",
-    "title": "/blob/main/CHANGELOG.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/traffic-to-badge/blob/main/LICENSE",
-    "title": "/blob/main/LICENSE",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/yi-Xu-0100/traffic-to-badge/blob/v1.0.0/CHANGELOG_CN.md",
     "title": "/blob/v1.0.0/CHANGELOG_CN.md",
     "count": 1,
@@ -56,6 +50,12 @@
   {
     "path": "/yi-Xu-0100/traffic-to-badge/commits/main/CHANGELOG_CN.md",
     "title": "/commits/main/CHANGELOG_CN.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/traffic-to-badge/community",
+    "title": "/community",
     "count": 1,
     "uniques": 1
   }
