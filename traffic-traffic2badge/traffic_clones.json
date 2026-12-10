@@ -11128,14 +11128,14 @@
       "uniques": 8
     },
     {
-      "timestamp": "2026-11-25T00:00:00Z",
-      "count": 14,
-      "uniques": 8
-    },
-    {
       "timestamp": "2026-11-26T00:00:00Z",
       "count": 23,
       "uniques": 13
+    },
+    {
+      "timestamp": "2026-11-25T00:00:00Z",
+      "count": 14,
+      "uniques": 8
     },
     {
       "timestamp": "2026-11-27T00:00:00Z",
