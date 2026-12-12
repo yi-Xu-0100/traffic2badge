@@ -6,22 +6,10 @@
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/traffic-to-badge/blob/main/README.md",
-    "title": "/blob/main/README.md",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "path": "/yi-Xu-0100/traffic-to-badge/issues/22",
     "title": "/issues/22",
     "count": 2,
     "uniques": 2
-  },
-  {
-    "path": "/yi-Xu-0100/traffic-to-badge",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
   },
   {
     "path": "/yi-Xu-0100/traffic-to-badge/blob/main/.README.md",
@@ -36,8 +24,14 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/traffic-to-badge/blob/v1.0.0/CHANGELOG_CN.md",
-    "title": "/blob/v1.0.0/CHANGELOG_CN.md",
+    "path": "/yi-Xu-0100/traffic-to-badge/blob/main/README.md",
+    "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/traffic-to-badge/commit/83d41e004e320d8a8a3b8f9efbd0c25e9da5edd5",
+    "title": "/commit/83d41e004e320d8a8a3b8f9efbd0c25e9da5edd5",
     "count": 1,
     "uniques": 1
   },
@@ -56,6 +50,12 @@
   {
     "path": "/yi-Xu-0100/traffic-to-badge/forks",
     "title": "/forks",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/traffic-to-badge/graphs/contributors",
+    "title": "/graphs/contributors",
     "count": 1,
     "uniques": 1
   }
