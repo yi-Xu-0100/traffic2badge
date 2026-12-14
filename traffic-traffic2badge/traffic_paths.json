@@ -2,6 +2,12 @@
   {
     "path": "/yi-Xu-0100/traffic2badge",
     "title": "Overview",
+    "count": 4,
+    "uniques": 4
+  },
+  {
+    "path": "/yi-Xu-0100/traffic2badge/activity",
+    "title": "/activity",
     "count": 2,
     "uniques": 2
   },
@@ -10,12 +16,6 @@
     "title": "/blob/main/README_CN.md",
     "count": 2,
     "uniques": 2
-  },
-  {
-    "path": "/yi-Xu-0100/traffic2badge/activity",
-    "title": "/activity",
-    "count": 1,
-    "uniques": 1
   },
   {
     "path": "/yi-Xu-0100/traffic2badge/blob/main/.gitignore",

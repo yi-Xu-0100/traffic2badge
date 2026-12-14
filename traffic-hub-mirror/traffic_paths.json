@@ -2,12 +2,18 @@
   {
     "path": "/yi-Xu-0100/hub-mirror",
     "title": "Overview",
-    "count": 18,
+    "count": 20,
     "uniques": 7
   },
   {
-    "path": "/yi-Xu-0100/hub-mirror/actions",
-    "title": "/actions",
+    "path": "/yi-Xu-0100/hub-mirror/issues",
+    "title": "/issues",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/Yikun/hub-mirror-action",
+    "title": "on",
     "count": 1,
     "uniques": 1
   },
@@ -44,12 +50,6 @@
   {
     "path": "/yi-Xu-0100/hub-mirror/blob/main/static/add_secret_key.png",
     "title": "/blob/main/static/add_secret_key.png",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/hub-mirror/commit/66c35c0e650700c2a66db32c321fe1e518f55d79",
-    "title": "/commit/66c35c0e650700c2a66db32c321fe1e518f55d79",
     "count": 1,
     "uniques": 1
   },
