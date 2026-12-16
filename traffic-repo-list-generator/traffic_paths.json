@@ -1,13 +1,13 @@
 [
   {
-    "path": "/yi-Xu-0100/repo-list-generator/blob/main/.github/dependabot.yml",
-    "title": "/blob/main/.github/dependabot.yml",
-    "count": 2,
-    "uniques": 2
+    "path": "/yi-Xu-0100/repo-list-generator/tree/main/.husky",
+    "title": "/tree/main/.husky",
+    "count": 3,
+    "uniques": 3
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/releases",
-    "title": "/releases",
+    "path": "/yi-Xu-0100/repo-list-generator/blob/main/.github/dependabot.yml",
+    "title": "/blob/main/.github/dependabot.yml",
     "count": 2,
     "uniques": 2
   },
@@ -54,8 +54,8 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/commit/609781830b72c91f1ad0adfe114e7aa2e77547e2",
-    "title": "/commit/609781830b72c91f1ad0adfe114e7aa2e77547e2",
+    "path": "/yi-Xu-0100/repo-list-generator/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
+    "title": "/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
     "count": 1,
     "uniques": 1
   }
