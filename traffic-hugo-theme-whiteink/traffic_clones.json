@@ -5648,14 +5648,14 @@
       "uniques": 7
     },
     {
-      "timestamp": "2026-12-02T00:00:00Z",
-      "count": 46,
-      "uniques": 40
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 46,
       "uniques": 38
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 46,
+      "uniques": 40
     },
     {
       "timestamp": "2026-12-04T00:00:00Z",

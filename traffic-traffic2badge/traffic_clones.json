@@ -11163,14 +11163,14 @@
       "uniques": 2
     },
     {
-      "timestamp": "2026-12-02T00:00:00Z",
-      "count": 15,
-      "uniques": 8
-    },
-    {
       "timestamp": "2026-12-03T00:00:00Z",
       "count": 17,
       "uniques": 10
+    },
+    {
+      "timestamp": "2026-12-02T00:00:00Z",
+      "count": 15,
+      "uniques": 8
     },
     {
       "timestamp": "2026-12-04T00:00:00Z",
