@@ -6,6 +6,12 @@
     "uniques": 4
   },
   {
+    "path": "/yi-Xu-0100/traffic-to-badge/commit/67081a71bc883d9316cf835ad80c3cd4a2ae8ce2",
+    "title": "/commit/67081a71bc883d9316cf835ad80c3cd4a2ae8ce2",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/yi-Xu-0100/traffic-to-badge/pull/74",
     "title": "/pull/74",
     "count": 2,
@@ -30,14 +36,14 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/traffic-to-badge/commit/67081a71bc883d9316cf835ad80c3cd4a2ae8ce2",
-    "title": "/commit/67081a71bc883d9316cf835ad80c3cd4a2ae8ce2",
+    "path": "/yi-Xu-0100/traffic-to-badge/commit/83d41e004e320d8a8a3b8f9efbd0c25e9da5edd5",
+    "title": "/commit/83d41e004e320d8a8a3b8f9efbd0c25e9da5edd5",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/traffic-to-badge/commit/83d41e004e320d8a8a3b8f9efbd0c25e9da5edd5",
-    "title": "/commit/83d41e004e320d8a8a3b8f9efbd0c25e9da5edd5",
+    "path": "/yi-Xu-0100/traffic-to-badge/commit/a08fb905718ae3e5f75a314e85883c66515f530e",
+    "title": "/commit/a08fb905718ae3e5f75a314e85883c66515f530e",
     "count": 1,
     "uniques": 1
   },
@@ -50,12 +56,6 @@
   {
     "path": "/yi-Xu-0100/traffic-to-badge/commits/main/CHANGELOG.md",
     "title": "/commits/main/CHANGELOG.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/traffic-to-badge/forks",
-    "title": "/forks",
     "count": 1,
     "uniques": 1
   }

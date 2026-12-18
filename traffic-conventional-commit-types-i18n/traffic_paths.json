@@ -4,5 +4,17 @@
     "title": "/blob/main/README.md",
     "count": 3,
     "uniques": 3
+  },
+  {
+    "path": "/yi-Xu-0100/conventional-commit-types-i18n/forks",
+    "title": "/forks",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/conventional-commit-types-i18n/pulls",
+    "title": "/pulls",
+    "count": 1,
+    "uniques": 1
   }
 ]

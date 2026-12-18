@@ -2,12 +2,30 @@
   {
     "path": "/yi-Xu-0100/repo-list-generator/tree/main/.husky",
     "title": "/tree/main/.husky",
-    "count": 3,
-    "uniques": 3
+    "count": 4,
+    "uniques": 4
   },
   {
     "path": "/yi-Xu-0100/repo-list-generator/blob/main/.github/dependabot.yml",
     "title": "/blob/main/.github/dependabot.yml",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/repo-list-generator/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
+    "title": "/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/repo-list-generator/commit/cef51fe80936249c2160d338a5d1932f92e55980",
+    "title": "/commit/cef51fe80936249c2160d338a5d1932f92e55980",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/repo-list-generator/releases/tag/v1.1.1",
+    "title": "/releases/tag/v1.1.1",
     "count": 2,
     "uniques": 2
   },
@@ -38,24 +56,6 @@
   {
     "path": "/yi-Xu-0100/repo-list-generator/blob/main/CHANGELOG.md",
     "title": "/blob/main/CHANGELOG.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/repo-list-generator/blob/main/README.md",
-    "title": "/blob/main/README.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/repo-list-generator/commit/30703a14c5b3b54cbe82347d527137aa27329779",
-    "title": "/commit/30703a14c5b3b54cbe82347d527137aa27329779",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/repo-list-generator/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
-    "title": "/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
     "count": 1,
     "uniques": 1
   }
