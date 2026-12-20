@@ -8,14 +8,8 @@
   {
     "path": "/yi-Xu-0100/repo-list-generator/releases/tag/v1.1.1",
     "title": "/releases/tag/v1.1.1",
-    "count": 3,
-    "uniques": 3
-  },
-  {
-    "path": "/yi-Xu-0100/repo-list-generator/blob/main/.github/dependabot.yml",
-    "title": "/blob/main/.github/dependabot.yml",
-    "count": 2,
-    "uniques": 2
+    "count": 4,
+    "uniques": 4
   },
   {
     "path": "/yi-Xu-0100/repo-list-generator/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
@@ -30,14 +24,8 @@
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/repo-list-generator/blob/main/.eslintignore",
-    "title": "/blob/main/.eslintignore",
+    "path": "/yi-Xu-0100/repo-list-generator/blob/main/.github/dependabot.yml",
+    "title": "/blob/main/.github/dependabot.yml",
     "count": 1,
     "uniques": 1
   },
@@ -56,6 +44,18 @@
   {
     "path": "/yi-Xu-0100/repo-list-generator/blob/main/README.md",
     "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/repo-list-generator/commit/30703a14c5b3b54cbe82347d527137aa27329779",
+    "title": "/commit/30703a14c5b3b54cbe82347d527137aa27329779",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/repo-list-generator/commit/609781830b72c91f1ad0adfe114e7aa2e77547e2",
+    "title": "/commit/609781830b72c91f1ad0adfe114e7aa2e77547e2",
     "count": 1,
     "uniques": 1
   }

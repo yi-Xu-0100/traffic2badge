@@ -2,12 +2,30 @@
   {
     "path": "/yi-Xu-0100/license-generator/actions",
     "title": "/actions",
-    "count": 3,
-    "uniques": 2
+    "count": 4,
+    "uniques": 3
   },
   {
     "path": "/yi-Xu-0100/license-generator",
     "title": "Overview",
+    "count": 4,
+    "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/license-generator/blob/main/CHANGELOG.md",
+    "title": "/blob/main/CHANGELOG.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/license-generator/blame/main/.github/workflows/CC0-1.0.yml",
+    "title": "/blame/main/.github/workflows/CC0-1.0.yml",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/license-generator/blob/main/.github/workflows/CC0-1.0.yml",
+    "title": "/blob/main/.github/workflows/CC0-1.0.yml",
     "count": 1,
     "uniques": 1
   },
@@ -18,14 +36,14 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/license-generator/blob/main/CHANGELOG.md",
-    "title": "/blob/main/CHANGELOG.md",
+    "path": "/yi-Xu-0100/license-generator/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/license-generator/blob/main/LICENSE",
-    "title": "/blob/main/LICENSE",
+    "path": "/yi-Xu-0100/license-generator/branches",
+    "title": "/branches",
     "count": 1,
     "uniques": 1
   },
