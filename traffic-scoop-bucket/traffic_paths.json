@@ -2,7 +2,13 @@
   {
     "path": "/yi-Xu-0100/scoop-bucket",
     "title": "Overview",
-    "count": 2,
-    "uniques": 2
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/scoop-bucket/blob/main/.editorconfig",
+    "title": "/blob/main/.editorconfig",
+    "count": 1,
+    "uniques": 1
   }
 ]
