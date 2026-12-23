@@ -1,15 +1,15 @@
 [
   {
-    "path": "/yi-Xu-0100/license-generator/actions",
-    "title": "/actions",
-    "count": 6,
-    "uniques": 4
-  },
-  {
     "path": "/yi-Xu-0100/license-generator",
     "title": "Overview",
     "count": 5,
     "uniques": 3
+  },
+  {
+    "path": "/yi-Xu-0100/license-generator/actions",
+    "title": "/actions",
+    "count": 3,
+    "uniques": 2
   },
   {
     "path": "/yi-Xu-0100/license-generator/blob/main/CHANGELOG.md",
@@ -44,6 +44,12 @@
   {
     "path": "/yi-Xu-0100/license-generator/branches",
     "title": "/branches",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/license-generator/commit/6a187265c605e5545b87986a9c8115b4dad59ef4",
+    "title": "/commit/6a187265c605e5545b87986a9c8115b4dad59ef4",
     "count": 1,
     "uniques": 1
   },
