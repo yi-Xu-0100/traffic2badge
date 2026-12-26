@@ -12,6 +12,12 @@
     "uniques": 4
   },
   {
+    "path": "/yi-Xu-0100/repo-list-generator/blob/main/CHANGELOG.md",
+    "title": "/blob/main/CHANGELOG.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/yi-Xu-0100/repo-list-generator/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
     "title": "/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
     "count": 2,
@@ -36,20 +42,14 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/blob/main/.github/dependabot.yml",
-    "title": "/blob/main/.github/dependabot.yml",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/repo-list-generator/blob/main/CHANGELOG.md",
-    "title": "/blob/main/CHANGELOG.md",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/yi-Xu-0100/repo-list-generator/blob/main/README.md",
     "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/repo-list-generator/commit/7d583efae95f6ad837c889f5aeec8b25cf5b6b4d",
+    "title": "/commit/7d583efae95f6ad837c889f5aeec8b25cf5b6b4d",
     "count": 1,
     "uniques": 1
   },

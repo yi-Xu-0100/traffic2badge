@@ -2,13 +2,19 @@
   {
     "path": "/yi-Xu-0100/license-generator",
     "title": "Overview",
-    "count": 5,
+    "count": 6,
     "uniques": 3
   },
   {
     "path": "/yi-Xu-0100/license-generator/actions",
     "title": "/actions",
-    "count": 3,
+    "count": 4,
+    "uniques": 3
+  },
+  {
+    "path": "/yi-Xu-0100/license-generator/blob/main/.github/workflows/CC0-1.0.yml",
+    "title": "/blob/main/.github/workflows/CC0-1.0.yml",
+    "count": 2,
     "uniques": 2
   },
   {
@@ -36,8 +42,8 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/license-generator/blob/main/.github/workflows/CC0-1.0.yml",
-    "title": "/blob/main/.github/workflows/CC0-1.0.yml",
+    "path": "/yi-Xu-0100/license-generator/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
     "count": 1,
     "uniques": 1
   },
@@ -50,12 +56,6 @@
   {
     "path": "/yi-Xu-0100/license-generator/commit/6a187265c605e5545b87986a9c8115b4dad59ef4",
     "title": "/commit/6a187265c605e5545b87986a9c8115b4dad59ef4",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/license-generator/labels/wontfix",
-    "title": "/labels/wontfix",
     "count": 1,
     "uniques": 1
   }
