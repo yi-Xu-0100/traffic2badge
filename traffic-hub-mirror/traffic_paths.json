@@ -2,7 +2,7 @@
   {
     "path": "/yi-Xu-0100/hub-mirror",
     "title": "Overview",
-    "count": 30,
+    "count": 28,
     "uniques": 9
   },
   {
@@ -14,6 +14,12 @@
   {
     "path": "/yi-Xu-0100/hub-mirror/blob/main/README.md",
     "title": "/blob/main/README.md",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/hub-mirror/commit/36dbbd175ad33a2e8dbc931555dc214b4b2fb362",
+    "title": "/commit/36dbbd175ad33a2e8dbc931555dc214b4b2fb362",
     "count": 2,
     "uniques": 2
   },
@@ -38,12 +44,6 @@
   {
     "path": "/yi-Xu-0100/hub-mirror/blob/main/.prettierrc.json",
     "title": "/blob/main/.prettierrc.json",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/yi-Xu-0100/hub-mirror/commit/36dbbd175ad33a2e8dbc931555dc214b4b2fb362",
-    "title": "/commit/36dbbd175ad33a2e8dbc931555dc214b4b2fb362",
     "count": 1,
     "uniques": 1
   },
