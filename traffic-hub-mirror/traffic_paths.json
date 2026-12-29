@@ -2,7 +2,7 @@
   {
     "path": "/yi-Xu-0100/hub-mirror",
     "title": "Overview",
-    "count": 28,
+    "count": 27,
     "uniques": 9
   },
   {
@@ -30,12 +30,6 @@
     "uniques": 2
   },
   {
-    "path": "/Yikun/hub-mirror-action",
-    "title": "on",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/yi-Xu-0100/hub-mirror/activity",
     "title": "/activity",
     "count": 1,
@@ -48,14 +42,20 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/hub-mirror/commit/47945a01c5255ff51a92b373eb078ebaf8406f0b",
-    "title": "/commit/47945a01c5255ff51a92b373eb078ebaf8406f0b",
+    "path": "/yi-Xu-0100/hub-mirror/blob/main/LICENSE",
+    "title": "/blob/main/LICENSE",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/hub-mirror/commit/c087afe65f4efca3c85673682c18219d8797083b",
-    "title": "/commit/c087afe65f4efca3c85673682c18219d8797083b",
+    "path": "/yi-Xu-0100/hub-mirror/blob/main/static/add_secret_key.png",
+    "title": "/blob/main/static/add_secret_key.png",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/hub-mirror/commit/47945a01c5255ff51a92b373eb078ebaf8406f0b",
+    "title": "/commit/47945a01c5255ff51a92b373eb078ebaf8406f0b",
     "count": 1,
     "uniques": 1
   }
