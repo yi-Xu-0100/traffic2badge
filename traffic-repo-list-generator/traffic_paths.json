@@ -1,11 +1,5 @@
 [
   {
-    "path": "/yi-Xu-0100/repo-list-generator/tree/main/.husky",
-    "title": "/tree/main/.husky",
-    "count": 4,
-    "uniques": 4
-  },
-  {
     "path": "/yi-Xu-0100/repo-list-generator/blob/main/README.md",
     "title": "/blob/main/README.md",
     "count": 3,
@@ -24,6 +18,12 @@
     "uniques": 3
   },
   {
+    "path": "/yi-Xu-0100/repo-list-generator/tree/main/.husky",
+    "title": "/tree/main/.husky",
+    "count": 3,
+    "uniques": 3
+  },
+  {
     "path": "/yi-Xu-0100/repo-list-generator",
     "title": "Overview",
     "count": 2,
@@ -36,26 +36,26 @@
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
-    "title": "/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "path": "/yi-Xu-0100/repo-list-generator/commit/7d583efae95f6ad837c889f5aeec8b25cf5b6b4d",
     "title": "/commit/7d583efae95f6ad837c889f5aeec8b25cf5b6b4d",
     "count": 2,
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/commit/cef51fe80936249c2160d338a5d1932f92e55980",
-    "title": "/commit/cef51fe80936249c2160d338a5d1932f92e55980",
-    "count": 2,
-    "uniques": 2
+    "path": "/yi-Xu-0100/repo-list-generator/commit/30703a14c5b3b54cbe82347d527137aa27329779",
+    "title": "/commit/30703a14c5b3b54cbe82347d527137aa27329779",
+    "count": 1,
+    "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/commit/b8301bf61ceece26705541e97e141b650009794d",
-    "title": "/commit/b8301bf61ceece26705541e97e141b650009794d",
+    "path": "/yi-Xu-0100/repo-list-generator/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
+    "title": "/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/repo-list-generator/commit/635e694d6bf67690e59438308e32a5687f38942e",
+    "title": "/commit/635e694d6bf67690e59438308e32a5687f38942e",
     "count": 1,
     "uniques": 1
   }

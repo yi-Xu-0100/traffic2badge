@@ -1,5 +1,17 @@
 [
   {
+    "path": "/yi-Xu-0100/traffic-to-badge/issues/21",
+    "title": "/issues/21",
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "path": "/yi-Xu-0100/traffic-to-badge",
+    "title": "Overview",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/yi-Xu-0100/traffic-to-badge/blob/main/CHANGELOG.md",
     "title": "/blob/main/CHANGELOG.md",
     "count": 2,
@@ -18,14 +30,8 @@
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/traffic-to-badge/commit/67081a71bc883d9316cf835ad80c3cd4a2ae8ce2",
-    "title": "/commit/67081a71bc883d9316cf835ad80c3cd4a2ae8ce2",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "path": "/yi-Xu-0100/traffic-to-badge/issues/21",
-    "title": "/issues/21",
+    "path": "/yi-Xu-0100/traffic-to-badge/commit/d060e6b956d5b2996594afc76b682406500cf8a1",
+    "title": "/commit/d060e6b956d5b2996594afc76b682406500cf8a1",
     "count": 2,
     "uniques": 2
   },
@@ -36,26 +42,20 @@
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/traffic-to-badge/pull/74",
-    "title": "/pull/74",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "path": "/yi-Xu-0100/traffic-to-badge",
-    "title": "Overview",
-    "count": 1,
-    "uniques": 1
-  },
-  {
     "path": "/yi-Xu-0100/traffic-to-badge/blob/main/LICENSE",
     "title": "/blob/main/LICENSE",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/traffic-to-badge/blob/main/README_CN.md",
-    "title": "/blob/main/README_CN.md",
+    "path": "/yi-Xu-0100/traffic-to-badge/commit/381c5212f937972b62015524e452c56e08bf8d99",
+    "title": "/commit/381c5212f937972b62015524e452c56e08bf8d99",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/traffic-to-badge/commit/3bc781b693171a8af06ae870997c8609b7b4c702",
+    "title": "/commit/3bc781b693171a8af06ae870997c8609b7b4c702",
     "count": 1,
     "uniques": 1
   }
