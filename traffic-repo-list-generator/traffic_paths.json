@@ -18,12 +18,6 @@
     "uniques": 3
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/tree/main/.husky",
-    "title": "/tree/main/.husky",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/yi-Xu-0100/repo-list-generator",
     "title": "Overview",
     "count": 2,
@@ -38,6 +32,12 @@
   {
     "path": "/yi-Xu-0100/repo-list-generator/commit/7d583efae95f6ad837c889f5aeec8b25cf5b6b4d",
     "title": "/commit/7d583efae95f6ad837c889f5aeec8b25cf5b6b4d",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/repo-list-generator/tree/main/.husky",
+    "title": "/tree/main/.husky",
     "count": 2,
     "uniques": 2
   },

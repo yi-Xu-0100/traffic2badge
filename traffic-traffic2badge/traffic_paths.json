@@ -6,12 +6,6 @@
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/traffic2badge/commit/2574c6360aa28a36d3cbb16dad7c9e1bd52957d8",
-    "title": "/commit/2574c6360aa28a36d3cbb16dad7c9e1bd52957d8",
-    "count": 2,
-    "uniques": 2
-  },
-  {
     "path": "/yi-Xu-0100/traffic2badge/labels/good first issue",
     "title": "/labels/good first issue",
     "count": 2,
@@ -26,6 +20,12 @@
   {
     "path": "/yi-Xu-0100/traffic2badge/blob/main/README.md",
     "title": "/blob/main/README.md",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "path": "/yi-Xu-0100/traffic2badge/commit/2574c6360aa28a36d3cbb16dad7c9e1bd52957d8",
+    "title": "/commit/2574c6360aa28a36d3cbb16dad7c9e1bd52957d8",
     "count": 1,
     "uniques": 1
   },
