@@ -1,5 +1,11 @@
 [
   {
+    "path": "/yi-Xu-0100/repo-list-generator/blob/main/CHANGELOG.md",
+    "title": "/blob/main/CHANGELOG.md",
+    "count": 3,
+    "uniques": 3
+  },
+  {
     "path": "/yi-Xu-0100/repo-list-generator/blob/main/README.md",
     "title": "/blob/main/README.md",
     "count": 3,
@@ -12,20 +18,8 @@
     "uniques": 3
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/releases/tag/v1.1.1",
-    "title": "/releases/tag/v1.1.1",
-    "count": 3,
-    "uniques": 3
-  },
-  {
     "path": "/yi-Xu-0100/repo-list-generator",
     "title": "Overview",
-    "count": 2,
-    "uniques": 2
-  },
-  {
-    "path": "/yi-Xu-0100/repo-list-generator/blob/main/CHANGELOG.md",
-    "title": "/blob/main/CHANGELOG.md",
     "count": 2,
     "uniques": 2
   },
@@ -36,10 +30,16 @@
     "uniques": 2
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/tree/main/.husky",
-    "title": "/tree/main/.husky",
+    "path": "/yi-Xu-0100/repo-list-generator/releases/tag/v1.1.1",
+    "title": "/releases/tag/v1.1.1",
     "count": 2,
     "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/repo-list-generator/blob/0631b9ccbee1f9cb9ad457ff573b7c39a8dd4d7d/CHANGELOG.md",
+    "title": "/blob/0631b9ccbee1f9cb9ad457ff573b7c39a8dd4d7d/CHANGELOG.md",
+    "count": 1,
+    "uniques": 1
   },
   {
     "path": "/yi-Xu-0100/repo-list-generator/commit/30703a14c5b3b54cbe82347d527137aa27329779",
@@ -48,14 +48,14 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
-    "title": "/commit/406cb47185f43f16b48239da34c84cdb73c40d0a",
+    "path": "/yi-Xu-0100/repo-list-generator/commit/635e694d6bf67690e59438308e32a5687f38942e",
+    "title": "/commit/635e694d6bf67690e59438308e32a5687f38942e",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/repo-list-generator/commit/635e694d6bf67690e59438308e32a5687f38942e",
-    "title": "/commit/635e694d6bf67690e59438308e32a5687f38942e",
+    "path": "/yi-Xu-0100/repo-list-generator/commit/ba93d03083e18e672532c435771bcfa72af33724",
+    "title": "/commit/ba93d03083e18e672532c435771bcfa72af33724",
     "count": 1,
     "uniques": 1
   }

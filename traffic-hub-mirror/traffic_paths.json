@@ -2,14 +2,14 @@
   {
     "path": "/yi-Xu-0100/hub-mirror",
     "title": "Overview",
-    "count": 27,
+    "count": 29,
     "uniques": 10
   },
   {
     "path": "/yi-Xu-0100/hub-mirror/blob/main/CHANGELOG.md",
     "title": "/blob/main/CHANGELOG.md",
-    "count": 3,
-    "uniques": 3
+    "count": 5,
+    "uniques": 5
   },
   {
     "path": "/yi-Xu-0100/hub-mirror/blob/main/README.md",
@@ -26,6 +26,12 @@
   {
     "path": "/yi-Xu-0100/hub-mirror/commit/c087afe65f4efca3c85673682c18219d8797083b",
     "title": "/commit/c087afe65f4efca3c85673682c18219d8797083b",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/yi-Xu-0100/hub-mirror/commits/main/CHANGELOG.md",
+    "title": "/commits/main/CHANGELOG.md",
     "count": 2,
     "uniques": 2
   },
@@ -48,8 +54,8 @@
     "uniques": 1
   },
   {
-    "path": "/yi-Xu-0100/hub-mirror/commit/a564aab17d7ec9167dfc7e696a79c314754fa380",
-    "title": "/commit/a564aab17d7ec9167dfc7e696a79c314754fa380",
+    "path": "/yi-Xu-0100/hub-mirror/blob/main/static/generate_secret_token.png",
+    "title": "/blob/main/static/generate_secret_token.png",
     "count": 1,
     "uniques": 1
   }
